@@ -1,8 +1,8 @@
 BsMax is free addon for Blender 3D
 
-Primitive Objects
-Keymaps
-Float menue
-Curve Tools
+* Primitives
+* Keymaps
+* Float menue
+* Curve Tools
 
 
