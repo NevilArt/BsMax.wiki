@@ -2,7 +2,7 @@ BsMax is free addon for Blender 3D
 
 * [Primitives](https://github.com/NevilArt/BsMax_2_80/wiki/Primitives)
 * [Keymaps](https://github.com/NevilArt/BsMax_2_80/wiki/Keymaps)
-* Float menue
-* Tools
+* [Float menue](https://github.com/NevilArt/BsMax_2_80/wiki/Float-menue)
+* [Tools]()
 
 
