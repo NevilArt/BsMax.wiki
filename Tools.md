@@ -12,9 +12,11 @@
 * select
 * transform
 * view
+
 **special**
 * 3DsMax
 * Maya
 * Blender
+
 **assistant**
 * rig
