@@ -19,4 +19,4 @@
 * Blender
 
 **assistant**
-* rig
+* [Rigg](https://github.com/NevilArt/BsMax_2_80/wiki/rigg-tools)
