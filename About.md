@@ -1,8 +1,9 @@
 ### BsMax is Free and open source add-on for Blender 3D
 
 ## What is BsMax can do
-* able to mimics other software UI in Blender much as possible.
+* Mimic
 
+BsMax able to mimics other software UI in Blender much as possible.
 by default nothing change in blender until you select one in add-on preferences  
 for now mostly 3DsMax part done but work in progress for other apps too.
 
