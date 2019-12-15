@@ -6,9 +6,12 @@
 * Icosphere
 * Capsule
 * Cylinder
-* Tupe
+* Tube
 * Torus
 * Pyramid
+* Oil tank (Under Construction)
+* Teapot (Under Construction)
+* Super Geometry (Under Construction)
 
 **Curve objects**
 * Line
