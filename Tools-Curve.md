@@ -1,0 +1,11 @@
+## Curve Tools
+
+* Boolean
+* Chamfer/Fillet
+Chamfer divide a Bezier_point with a straight line fillet divide by an Arc 
+* Divide plus
+Add points between 2 selected Bezier_point plus Bias, Squeeze and Shift effect 
+* Insert
+Add new point in clicked point on curve (Under Construction)
+* Outline
+Offset and clone the selected spline
