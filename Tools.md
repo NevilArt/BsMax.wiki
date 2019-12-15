@@ -2,7 +2,7 @@
 * animation
 * armature
 * camera
-* curve
+* [Curve](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Curve)
 * font
 * light
 * material
