@@ -1,7 +1,7 @@
 **Public**
 * animation
 * armature
-* camera
+* [camera](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Camera)
 * [Curve](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Curve)
 * font
 * light
