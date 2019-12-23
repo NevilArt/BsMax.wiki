@@ -7,7 +7,7 @@
 * light
 * material
 * mesh
-* object
+* [Object](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Objects)
 * render
 * select
 * transform
