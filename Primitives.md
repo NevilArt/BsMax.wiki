@@ -1,3 +1,12 @@
+## Blender Primitive Objects
+* Instant draw
+* Change parameters any time
+* Create aligned on active view-port
+* Navigate while draw
+* Animate-able via parameters
+* Snap (Not ready yet)
+* Auto Align (Not ready yet)
+
 **Mesh objects**
 * Plane
 * Box
