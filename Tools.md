@@ -11,7 +11,7 @@
 * render
 * select
 * transform
-* view
+* [View](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-View)
 
 **special**
 * 3DsMax
