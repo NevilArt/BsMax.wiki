@@ -15,9 +15,9 @@
 </div>
 </div>
 <table><h2>Navigation</h2>
-<tr> <td> View Pan          </td> <td> MMB                 </td> </tr>
-<tr> <td> View Rotate </td> <td> Alt + MMB                 </td> </tr>
-<tr> <td> View Zoom   </td> <td> Ctrl +  Alt + MMB         </td> </tr>
+   <tr><td> View Pan </td><td> MMB </td></tr>
+   <tr><td> View Rotate </td><td> Alt + MMB </td> </tr>
+   <tr><td> View Zoom </td> <td> Ctrl +  Alt + MMB </td></tr>
 </table>
 <table><h2>Key maps</h2>
 <tr> <td> Subobject Level 1              </td> <td> 1                          </td> </tr>
@@ -116,11 +116,11 @@
 <tr> <td> Close Script                   </td> <td> Ctrl + W                   </td> </tr>
 </table>
 <table>
-<table><h2>Outliner</h2>
-<tr> <td> Rename                         </td> <td> F2                         </td> </tr>
-<tr> <td> Select children                </td> <td> LMB Doubleclick            </td> </tr>
-<tr> <td> Box Select                     </td> <td> LMB Tweak Right side       </td> </tr>
-<tr> <td> Drag and Drop                  </td> <td> LMB Tweak Left side        </td> </tr>
+<table><h2>Outliner (Blender 2.80 Only)</h2>
+   <tr><td> Rename </td> <td> F2 </td></tr>
+   <tr><td> Select children </td><td> LMB Doubleclick </td> </tr>
+   <tr><td> Box Select </td><td> LMB Tweak Right side </td> </tr>
+   <tr><td> Drag and Drop </td><td> LMB Tweak Left side </td> </tr>
 </table>
 <table><h2>Quad menu</h2>
 <tr> <td> Viewport (View 3D)   </td> <td> V                        </td> </tr>
