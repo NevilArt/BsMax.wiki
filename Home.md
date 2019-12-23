@@ -5,5 +5,6 @@ BsMax is free addon for Blender 3D
 * [Keymaps](https://github.com/NevilArt/BsMax_2_80/wiki/Keymaps)
 * [Float menue](https://github.com/NevilArt/BsMax_2_80/wiki/Float-menue)
 * [Tools](https://github.com/NevilArt/BsMax_2_80/wiki/Tools)
+* [Todo list](https://github.com/NevilArt/BsMax_2_80/wiki/Todo)
 
 
