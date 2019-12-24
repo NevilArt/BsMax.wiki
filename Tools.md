@@ -4,7 +4,7 @@
 * [camera](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Camera)
 * [Curve](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Curve)
 * font
-* light
+* [light](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Light)
 * material
 * mesh
 * [Object](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Objects)
