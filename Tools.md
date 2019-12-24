@@ -8,7 +8,7 @@
 * material
 * mesh
 * [Object](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Objects)
-* render
+* [render](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Render)
 * select
 * transform
 * [View](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-View)
