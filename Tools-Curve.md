@@ -1,6 +1,9 @@
 ## Curve Tools
 
 * Boolean
+
+Boolean 2 selected Splines in Union, Intersection, Difference or only cut from cross points.
+
 * Chamfer/Fillet
 
 Chamfer divide a Bezier_point with a straight line fillet divide by an Arc.
