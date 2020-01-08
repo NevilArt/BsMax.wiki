@@ -1,7 +1,6 @@
 # Primitives working to add
 
 ### Mesh Objects
-* Oiltank
 * Teapot
 * SuperGeo
 
