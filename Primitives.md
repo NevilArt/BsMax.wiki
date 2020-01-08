@@ -1,5 +1,5 @@
 ## Blender Primitive Objects
-* Instant draw
+* Create While drawing
 * Change parameters any time
 * Create aligned on active view-port
 * Navigate while draw
@@ -14,6 +14,7 @@
 * Sphere
 * Icosphere
 * Capsule
+* OilTank
 * Cylinder
 * Tube
 * Torus
