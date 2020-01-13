@@ -19,8 +19,8 @@
 * Tube
 * Torus
 * Pyramid
-* Oil tank (Under Construction)
-* Teapot (Under Construction)
+* Oil tank
+* Teapot
 * Super Geometry (Under Construction)
 
 **Curve objects**
