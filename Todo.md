@@ -1,7 +1,8 @@
 # Primitives working to add
 
+* Speed up the primitives create and update
+
 ### Mesh Objects
-* Teapot
 * SuperGeo
 
 ### Navigation
