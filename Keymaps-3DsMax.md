@@ -1,18 +1,4 @@
-<div dir="ltr" style="text-align: left;" trbidi="on">
-<html>
-    <head>
-     <style> 
-      table { font-family: arial, sans-serif; border-collapse: collapse; width: 100%; }
-      td, th { border: 1px solid #dddddd; text-align: left; }
-      * { box-sizing: border-box; }
-      .column { float: left; width: 50%; padding: 10px; }
-      .row:after { content: ""; display: table; clear: both; }
-     </style>
-    </head>
-    <body>
-      <div class="row">
-        <div class="column">
-</div>
+
 </div>
 <table><h2>Navigation</h2>
    <tr><td> View Pan </td><td> MMB </td></tr>
