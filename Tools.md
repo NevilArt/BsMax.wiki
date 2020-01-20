@@ -11,7 +11,7 @@
 * [render](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Render)
 * select
 * transform
-* uv
+* [uv](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-UV)
 * [View](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-View)
 
 **special**
