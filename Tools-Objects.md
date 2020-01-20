@@ -1,7 +1,16 @@
 ## Object Tools
 
-* Align Objects 
-* Clone Objects 
+* Align Objects
+
+   
+   bpy.ops.bsmax.alignselectedobjects()
+   Align Selected objects to Active Object or Cursor
+   Alt + A in Max mode
+ 
+* Clone Objects
+
+   bpy.ops.bsmax.cloneselectedobjects()
+   
 * Lattice/FFD Quick setup 
 * Rename Objects
 * Type-in transform
