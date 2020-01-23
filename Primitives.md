@@ -25,6 +25,13 @@
 
 **Curve objects**
 * Line
+   * Draw curve on click points.
+   * Click creates Vector(Free) knot
+   * Click and Drag creates Bezier knot
+   * Right Click Finish Drawing
+   * BackSpace Delete last knot
+   * Click on start Bezier point asks for close the line
+
 * Rectangle
 * Circle
 * Ellipse
