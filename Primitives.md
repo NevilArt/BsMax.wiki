@@ -31,6 +31,7 @@
    * Right Click Finish Drawing
    * BackSpace Delete last knot
    * Click on start Bezier point asks for close the line
+   * Hold Shift key while drawing makes straight line auto aligned to view axis
 
 * Rectangle
 * Circle
