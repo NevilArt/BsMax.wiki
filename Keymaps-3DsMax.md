@@ -88,9 +88,10 @@
 <tr> <td> Undo/Redo                      </td> <td> Ctrl + Z and Ctrl + Y      </td> </tr>
 <tr> <td> Safe frame toggle              </td> <td> Shift + F                  </td> </tr>
 <tr> <td> Select Similars                </td> <td> Ctrl + Q                   </td> </tr>
-<tr> <td> View Undo                      </td> <td> Shift + Z                  </td> </tr>
-<tr> <td> View Redo                      </td> <td> Shift + Y                  </td> </tr>
+<tr> <td> View Undo/Redo                 </td> <td> Shift + Z and Shift + Y    </td> </tr>
+<tr> <td> Side Tool panels               </td> <td> "[" and "]"                </td> </tr>
 </table>
+
 <table><h2>Text Editor</h2>
 <tr> <td> Execute Script                 </td> <td> Ctrl + E and F5            </td> </tr>
 <tr> <td> Auto complete                  </td> <td> Ctrl + Enter               </td> </tr>
