@@ -1,5 +1,4 @@
-<table><h2>Key maps</h2>
-<table><h2>Quad menu</h2>
+<table><h2>3DsMax Quad menu</h2>
 <tr> <td> Viewport (View 3D)   </td> <td> V                        </td> </tr>
 <tr> <td> Default (View 3D)    </td> <td> RMB                      </td> </tr>
 <tr> <td> Coordinate (View 3D) </td> <td> Alt + RMB                </td> </tr>
