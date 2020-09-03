@@ -1,4 +1,4 @@
-<table><h2>Node Editor</h2>
+<table><h2>Node Editor (3DsMax Mode)</h2>
    <tr><td> Rename                         </td><td> F2                         </td></tr>
    <tr><td> Select All                     </td><td> Ctrl + A                   </td></tr>
    <tr><td> Select None                    </td><td> Ctrl + D                   </td></tr>
