@@ -4,6 +4,7 @@
 * Create aligned on active view-port
 * Navigate while draw
 * Animate-able via parameters
+* Create via python bpy.ops.object.create(type=['BOX'](https://github.com/NevilArt/BsMax_2_80/wiki/bpy.ops.object.create))
 * Snap (Not ready yet)
 * Auto Align (Not ready yet)
 
