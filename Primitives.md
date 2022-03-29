@@ -10,8 +10,17 @@
 
 **Mesh objects**
 * Plane
+
+![Plane](https://user-images.githubusercontent.com/36098311/160702264-e55666ef-6191-4da4-a1d8-cd02c5d4fb11.JPG)
+
 * Box
+
+![Box](https://user-images.githubusercontent.com/36098311/160702923-3de30073-0114-4a42-b80d-251c8f23eecb.JPG)
+
 * Cone
+
+![Cone](https://user-images.githubusercontent.com/36098311/160702949-4f5931d3-ae87-434b-bc44-4a914b6903d8.JPG)
+
 * Sphere
 * Icosphere
 * Capsule
