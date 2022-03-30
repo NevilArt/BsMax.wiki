@@ -1,12 +1,11 @@
 ## Blender Primitive Objects
 * Create While drawing
 * Change parameters any time
-* Create aligned on active view-port
 * Navigate while draw
 * Animate-able via parameters
 * Create via python bpy.ops.object.create(type=['BOX'](https://github.com/NevilArt/BsMax/wiki/bpy.ops.object.create))
+* Draw on Floor, Surface and View
 * Snap (Not ready yet)
-* Auto Align (Not ready yet)
 
 **Mesh objects**
 * Plane
@@ -76,13 +75,41 @@
    * Click on start Bezier point asks for close the line
    * Hold Shift key while drawing makes straight line auto aligned to view axis
 
+![Line](https://user-images.githubusercontent.com/36098311/160762219-2267dc87-842c-4c6c-afab-6a201cbe57c8.JPG)
+
 * Rectangle
+
+![Rectangle](https://user-images.githubusercontent.com/36098311/160762246-302e4127-a9d8-45c4-9869-e36830cf09d6.JPG)
+
 * Circle
+
+![Circle](https://user-images.githubusercontent.com/36098311/160762282-c9f2ebba-dec4-46ab-9485-687238d7a7ef.JPG)
+
 * Ellipse
+
+![Elipse](https://user-images.githubusercontent.com/36098311/160762312-f5269328-9242-4151-855e-6dc882259c94.JPG)
+
 * Arc
+
+![Arc](https://user-images.githubusercontent.com/36098311/160762339-f74578f7-2e01-4280-98e8-0831f67479f1.JPG)
+
 * Donut
+
+![Donut](https://user-images.githubusercontent.com/36098311/160762364-514426e4-8728-4b41-8e14-76020e738385.JPG)
+
 * NGon
+
+![NGon](https://user-images.githubusercontent.com/36098311/160762388-7946ab6c-92c9-4b5b-ac3b-1aa413321de3.JPG)
+
 * Star
+
+![Star](https://user-images.githubusercontent.com/36098311/160762410-cf776fae-6dd2-4c06-8861-7b852fa8dc6a.JPG)
+
 * Helix
+
+![Helix](https://user-images.githubusercontent.com/36098311/160762426-d7ab5846-526f-4e46-ac41-5388f6193015.JPG)
+
 * Profilo
+
+![Profilo](https://user-images.githubusercontent.com/36098311/160762449-32e7bab2-2f32-4431-aee8-26496c0b5fc8.JPG)
 
