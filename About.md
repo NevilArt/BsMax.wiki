@@ -7,7 +7,7 @@
 * [Modeling](https://github.com/NevilArt/BsMax/wiki/Modeling-Tools)
 * [Rig](https://github.com/NevilArt/BsMax/wiki/Rig-Tools)
 * [Animation](https://github.com/NevilArt/BsMax/wiki/Animation-Tools)
-* Render
+* [Render](https://github.com/NevilArt/BsMax/wiki/Render-Tools)
 
 # UI Simulation
 
