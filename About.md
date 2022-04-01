@@ -4,7 +4,7 @@
 
 # Tools
 
-* Modeling
+* [Modeling](https://github.com/NevilArt/BsMax/wiki/Modeling-Tools)
 * Rig
 * Animation
 * Render
