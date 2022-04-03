@@ -1,18 +1,18 @@
 **Public**
 * animation
 * armature
-* [camera](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Camera)
-* [Curve](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Curve)
+* [camera](https://github.com/NevilArt/BsMax/wiki/Tools-Camera)
+* [Curve](https://github.com/NevilArt/BsMax/wiki/Tools-Curve)
 * font
-* [light](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Light)
+* [light](https://github.com/NevilArt/BsMax/wiki/Tools-Light)
 * material
 * mesh
-* [Object](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Objects)
-* [render](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-Render)
+* [Object](https://github.com/NevilArt/BsMax/wiki/Tools-Objects)
+* [render](https://github.com/NevilArt/BsMax/wiki/Tools-Render)
 * select
 * transform
-* [uv](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-UV)
-* [View](https://github.com/NevilArt/BsMax_2_80/wiki/Tools-View)
+* [uv](https://github.com/NevilArt/BsMax/wiki/Tools-UV)
+* [View](https://github.com/NevilArt/BsMax/wiki/Tools-View)
 
 **special**
 * 3DsMax
@@ -20,4 +20,4 @@
 * Blender
 
 **assistant**
-* [Rigg](https://github.com/NevilArt/BsMax_2_80/wiki/rigg-tools)
+* [Rigg](https://github.com/NevilArt/BsMax/wiki/rigg-tools)
