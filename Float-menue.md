@@ -1,4 +1,4 @@
-## Quad menu
+## [Quad menu](https://github.com/NevilArt/BsMax/wiki/3DsMax-Quadmenu)
 
    bpy.ops.bsmax.view3dquadmenue(menu, space)
    
