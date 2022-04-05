@@ -14,7 +14,7 @@
 BsMax able to simulate other software UI in Blender much as possible.
 by default nothing change in blender until you select one in add-on preferences  
 for now mostly 3DsMax part done but work in progress for other apps too.
-* 3DsMax
+* [3DsMax](https://github.com/NevilArt/BsMax/wiki/3DsMax-Quadmenu)
 
 # Dependency
 
