@@ -8,7 +8,7 @@
 * Material
 * Mesh
 * [Object](https://github.com/NevilArt/BsMax/wiki/Tools-Objects)
-* Particle/Hair
+* [Particle/Hair](https://github.com/NevilArt/BsMax/wiki/Tools-Particle)
 * [Render](https://github.com/NevilArt/BsMax/wiki/Tools-Render)
 * Select
 * [Transform](https://github.com/NevilArt/BsMax/wiki/Transform-Tools)
